@@ -5,16 +5,20 @@ It reads Coriolis flowmeters in real time, controls the batch, and produces a le
 
 > **Source code is proprietary and not publicly available.** This repository documents the system's purpose, architecture and design decisions.
 
-![PULSE running against a real Coriolis flowmeter](Screenshots/BENCH-TEST.JPG)
+![PULSE running against a real Coriolis flowmeter](Screenshots/BENCH-TEST.jpg)
+
 *Bench test with a real Coriolis flowmeter and transmitter*
 
-![Main operator screen](Screenshots/PULSE_MARINE.png)
+![Main operator screen](Screenshots/PULSE%20MARINE.png)
+
 *Main operator screen: live measurements, batch control, ticket and reporting actions*
 
-![Process log](Screenshots/SCADA-PROSES-log.png)
+![Process log](Screenshots/SCADA-PROSES.png)
+
 *Process log: per-cycle readings, Modbus response times and read failures*
 
 ![Diagnostics](Screenshots/SCADA-DIAGNOSTIK.png)
+
 *Diagnostics: live gauges, trends and event log*
 
 ## What is custody transfer?
